@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm list *)",
+      "Bash(npx create-next-app *)",
+      "Bash(npx shadcn@latest --help)",
+      "Bash(curl -s \"https://fonts.google.com/specimen/Pyidaungsu\")",
+      "Bash(npx shadcn@latest search accordion button card badge sheet separator)",
+      "Bash(npx shadcn@latest add --help)",
+      "Bash(npm show *)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "Bash(npx create-next-app@14 aiagency-mm --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm --yes)",
+      "Bash(npm install *)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add card badge sheet separator accordion --yes)",
+      "Bash(npm run *)",
+      "Bash(npx shadcn@latest add dialog input progress select textarea tabs --yes)",
+      "Bash(npx tsc *)"
+    ],
+    "additionalDirectories": [
+      "/Users/emerald/Documents/PersonalProject/social hub mm/app/dashboard/briefs/[id]"
+    ]
+  }
+}
